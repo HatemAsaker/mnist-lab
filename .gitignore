@@ -1,0 +1,13 @@
+# dataset (download it from Kaggle instead)
+data/
+
+# virtual environment
+.venv/
+
+# files Python, Jupyter and pytest create automatically
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# VS Code settings
+.vscode/
